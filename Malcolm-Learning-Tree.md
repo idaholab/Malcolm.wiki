@@ -33,11 +33,13 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
             * [Alerting](https://github.com/idaholab/Malcolm#373)
     - Arkime
         + Overview (video done in phase 1?)
+        + [Queries and Filters](https://github.com/idaholab/Malcolm#366)
         + [Sessions](https://github.com/idaholab/Malcolm#354)
         + [SPIView](https://github.com/idaholab/Malcolm#355)
         + [SPIGraph](https://github.com/idaholab/Malcolm#356)
         + [Connections](https://github.com/idaholab/Malcolm#357)
         + [Hunt](https://github.com/idaholab/Malcolm#358)
+        + [CyberChef](https://github.com/idaholab/Malcolm#362)
     - NetBox
         + Overview (video done in phase 1?)
         + [Manual Inventory Population](https://github.com/idaholab/Malcolm#375)
@@ -52,7 +54,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
         + [Using MISP and STIX/TAXII Intelligence Feeds](https://github.com/idaholab/Malcolm#369)
         + [Log Enrichment](https://github.com/idaholab/Malcolm#377)
         + [Using Custom Rules and Scripts](https://github.com/idaholab/Malcolm#361)
-        + [Using the Malcolm API](https://github.com/idaholab/Malcolm#392)
+        + [Using the Malcolm REST API](https://github.com/idaholab/Malcolm#392)
 * Hedgehog Linux
     - [Installing Hedgehog Linux](https://github.com/idaholab/Malcolm#448)
     - [Configuring Hedgehog Linux](https://github.com/idaholab/Malcolm#451)
