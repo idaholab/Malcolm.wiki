@@ -12,7 +12,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
             * [Deploying Malcolm Using AWS EC2 With an AMI](https://github.com/idaholab/Malcolm#379)
     - Configuration
         + [Configuring Malcolm](https://github.com/idaholab/Malcolm#344)
-        + [Running Malcolm(https://github.com/idaholab/Malcolm#351)
+        + [Running Malcolm](https://github.com/idaholab/Malcolm#351)
         + Ingesting traffic
             * [Capturing Live Network Traffic for Analysis](https://github.com/idaholab/Malcolm#353)
             * [Uploading PCAP for Analysis](https://github.com/idaholab/Malcolm#352)
