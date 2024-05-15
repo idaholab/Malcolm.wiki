@@ -4,7 +4,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
     - Installation
         + [Installing Malcolm Using the Installation ISO](https://github.com/idaholab/Malcolm/issues/342)
         + [Installing Malcolm on Linux Using Docker](https://github.com/idaholab/Malcolm/issues/343)
-        + [Installing Malcolm on Microsoft Windows Using WSL2 and Docker](https://github.com/idaholab/Malcolm/issues/348)
+        + [Installing Malcolm on Microsoft Windows Using WSL and Docker](https://github.com/idaholab/Malcolm/issues/348)
         + [Installing Malcolm on macOS Using Docker](https://github.com/idaholab/Malcolm/issues/349)
         + Cloud deployment
             * [Deploying Malcolm Using Kubernetes](https://github.com/idaholab/Malcolm/issues/363)
