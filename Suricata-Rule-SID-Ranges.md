@@ -23,6 +23,3 @@ This page is to help Malcolm developers track Suricata rule SIDs [shipped with M
 | -------- | ------- | ------- |
 | 1000000 | 1000499 | nsacyber's [ELITEWOLF](https://github.com/nsacyber/ELITEWOLF) ruleset | 
 | 1111500  |  1111599  | Digital Bond EtherNet/IP / CIP |
-| 2008500 | 2008599 | Emerging Threats SCADA ruleset |
-| 2011900 | 2014999 | Emerging Threats SCADA ruleset |
-| 2026000 | 2026099 | Emerging Threats SCADA ruleset |
