@@ -1,9 +1,10 @@
 The purpose of this page is to divide and arrange [Malcolm training topics](https://github.com/orgs/idaholab/projects/24) into a logical sequence.
 
 * Malcolm
+    - [Overview](https://www.youtube.com/watch?v=GdfKTIDqflw)
     - Installation
-        + [Installing Malcolm Using the Installation ISO](https://github.com/idaholab/Malcolm/issues/342)
-        + [Installing Malcolm on Linux Using Docker](https://github.com/idaholab/Malcolm/issues/343)
+        + [Installing Malcolm Using the Installation ISO](https://www.youtube.com/watch?v=7-x6IMy1GkQ) ([342](https://github.com/idaholab/Malcolm/issues/342))
+        + [Installing Malcolm on Linux Using Docker](https://www.youtube.com/watch?v=pQo4fyWB5xo) ([343](https://github.com/idaholab/Malcolm/issues/343))
         + [Installing Malcolm on Microsoft Windows Using WSL and Docker](https://github.com/idaholab/Malcolm/issues/348)
         + [Installing Malcolm on macOS Using Docker](https://github.com/idaholab/Malcolm/issues/349)
         + Cloud deployment
@@ -21,7 +22,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
         + [Using a Remote OpenSearch or Elasticsearch Instance](https://github.com/idaholab/Malcolm/issues/350)
         + [Managing OpenSearch/Elasticsearch Indexes](https://github.com/idaholab/Malcolm/issues/381)
     - OpenSearch Dashboards
-        + Overview (video done in phase 1?)
+        + [Overview](https://www.youtube.com/watch?v=r3ADSBoF4dQ)
         + [Pre-built Dashboards](https://github.com/idaholab/Malcolm/issues/359)
         + [Queries and Filters](https://github.com/idaholab/Malcolm/issues/367)
         + [Notices and Signatures](https://github.com/idaholab/Malcolm/issues/371)
@@ -32,7 +33,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
             * [Configuring Email for Alerting](https://github.com/idaholab/Malcolm/issues/372)
             * [Alerting](https://github.com/idaholab/Malcolm/issues/373)
     - Arkime
-        + Overview (video done in phase 1?)
+        + [Overview](https://www.youtube.com/watch?v=4KKET3oJ790)
         + [Queries and Filters](https://github.com/idaholab/Malcolm/issues/366)
         + [Sessions](https://github.com/idaholab/Malcolm/issues/354)
         + [SPIView](https://github.com/idaholab/Malcolm/issues/355)
@@ -41,7 +42,7 @@ The purpose of this page is to divide and arrange [Malcolm training topics](http
         + [Hunt](https://github.com/idaholab/Malcolm/issues/358)
         + [CyberChef](https://github.com/idaholab/Malcolm/issues/362)
     - NetBox
-        + Overview (video done in phase 1?)
+        + [Overview](https://www.youtube.com/watch?v=c__mZAGXmk0)
         + [Manual Inventory Population](https://github.com/idaholab/Malcolm/issues/375)
         + [Automatic Inventory Population](https://github.com/idaholab/Malcolm/issues/376)
         + [Asset Interaction Analysis](https://github.com/idaholab/Malcolm/issues/425)
