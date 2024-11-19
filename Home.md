@@ -1,1 +1,1 @@
-Welcome to the Malcolm wiki!
+The [Malcolm Wiki](https://github.com/cisagov/Malcolm/wiki) can be found upstream at CISA's Malcolm fork.
